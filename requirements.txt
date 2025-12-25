@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pydantic
+aiohttp
+requests
+python-socketio[asyncio_client]
+pywin32; platform_system == "Windows"

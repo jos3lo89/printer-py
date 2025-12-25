@@ -1,0 +1,18 @@
+{
+  "printers": {
+    "caja": {
+      "type": "local",
+      "name": "caja-pinter"
+    },
+    "cocina": {
+      "type": "network",
+      "ip": "192.168.18.36",
+      "port": 9100
+    },
+    "bebidas": {
+      "type": "network",
+      "ip": "192.168.18.68",
+      "port": 9100
+    }
+  }
+}
